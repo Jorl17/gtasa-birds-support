@@ -1,6 +1,6 @@
 # Birds Support
 
-Lets you use [Project Birds](https://www.patreon.com/c/MrRealistic) without installing MoonSDK and MoonAdditions. These two are large collections of functions for scripts, and Project Birds uses only one function of each. The two small files here contain only those.
+Lets you use [Project Birds](https://www.patreon.com/c/MrRealistic) without installing MoonSDK and [MoonAdditions](https://github.com/THE-FYP/MoonAdditions). These two are large collections of functions for scripts, and [Project Birds](https://www.patreon.com/c/MrRealistic) uses only one function of each. The two small files here contain only those.
 
 This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game.
 
@@ -12,11 +12,11 @@ This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl1
 
 ## Install
 
-1. Install MoonLoader and Project Birds.
+1. Install [MoonLoader](https://www.blast.hk/moonloader/) and [Project Birds](https://www.patreon.com/c/MrRealistic).
 2. Download this repository. You do not have to build anything.
-3. If you already have MoonSDK or MoonAdditions in `moonloader/lib`, stop here. You do not need these files, and other scripts can need the originals.
+3. If you already have MoonSDK or [MoonAdditions](https://github.com/THE-FYP/MoonAdditions) in `moonloader/lib`, stop here. You do not need these files, and other scripts can need the originals.
 4. Close the game and copy `MoonSDK.lua` and `MoonAdditions.lua` from the folder `lib` into `moonloader/lib` in the folder of the game.
-5. Start the game. The birds of Project Birds should be there.
+5. Start the game. The birds of [Project Birds](https://www.patreon.com/c/MrRealistic) should be there.
 
 To remove them, delete the two files.
 
@@ -24,15 +24,15 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## How it works
 
-- `MoonSDK.lua` contains `char.set_char_muted`, which stops a character from speaking. It calls the MoonLoader functions `disableCharSpeech` and `enableCharSpeech`.
+- `MoonSDK.lua` contains `char.set_char_muted`, which stops a character from speaking. It calls the [MoonLoader](https://www.blast.hk/moonloader/) functions `disableCharSpeech` and `enableCharSpeech`.
 - `MoonAdditions.lua` contains `get_current_weather`. It reads the weather of the game from `0xC81320` (`CWeather::OldWeatherType`).
 
 ## Test
 
-The test runs the two files in the `lua51.dll` of MoonLoader, with stand-ins for the functions of the game, and then loads the start of Project Birds with them. You need [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) to build it, and these files, which are not in this repository:
+The test runs the two files in the `lua51.dll` of [MoonLoader](https://www.blast.hk/moonloader/), with stand-ins for the functions of the game, and then loads the start of [Project Birds](https://www.patreon.com/c/MrRealistic) with them. You need [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) to build it, and these files, which are not in this repository:
 
-- `lua51.dll` from your own MoonLoader,
-- `ProjectBirds.luac` from your own Project Birds, in a folder `birds` next to the test.
+- `lua51.dll` from your own [MoonLoader](https://www.blast.hk/moonloader/),
+- `ProjectBirds.luac` from your own [Project Birds](https://www.patreon.com/c/MrRealistic), in a folder `birds` next to the test.
 
 Build and run it in the folder of this repository:
 
