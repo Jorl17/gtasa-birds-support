@@ -1,6 +1,6 @@
 # Birds Support
 
-Lets you use [Project Birds](https://www.patreon.com/c/MrRealistic) without installing MoonSDK and [MoonAdditions](https://github.com/THE-FYP/MoonAdditions). These two are large collections of functions for scripts, and [Project Birds](https://www.patreon.com/c/MrRealistic) uses only one function of each. The two small files here contain only those.
+Lets you use [Project Birds](https://www.patreon.com/c/MrRealistic) without installing [MoonSDK](https://www.patreon.com/c/MrRealistic) and [MoonAdditions](https://github.com/THE-FYP/MoonAdditions). These two are large collections of functions for scripts, and [Project Birds](https://www.patreon.com/c/MrRealistic) uses only one function of each. The two small files here contain only those.
 
 This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game.
 
@@ -14,7 +14,7 @@ This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl1
 
 1. Install [MoonLoader](https://www.blast.hk/moonloader/) and [Project Birds](https://www.patreon.com/c/MrRealistic).
 2. Download this repository. You do not have to build anything.
-3. If you already have MoonSDK or [MoonAdditions](https://github.com/THE-FYP/MoonAdditions) in `moonloader/lib`, stop here. You do not need these files, and other scripts can need the originals.
+3. If you already have [MoonSDK](https://www.patreon.com/c/MrRealistic) or [MoonAdditions](https://github.com/THE-FYP/MoonAdditions) in `moonloader/lib`, stop here. You do not need these files, and other scripts can need the originals.
 4. Close the game and copy `MoonSDK.lua` and `MoonAdditions.lua` from the folder `lib` into `moonloader/lib` in the folder of the game.
 5. Start the game. The birds of [Project Birds](https://www.patreon.com/c/MrRealistic) should be there.
 
