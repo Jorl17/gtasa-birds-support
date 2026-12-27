@@ -1,31 +1,44 @@
 # Birds Support
 
-Two small Lua modules with which [Project Birds](https://www.patreon.com/c/MrRealistic) runs without MoonSDK and MoonAdditions.
+Lets you use [Project Birds](https://www.patreon.com/c/MrRealistic) without installing MoonSDK and MoonAdditions. These two are large collections of functions for scripts, and Project Birds uses only one function of each. The two small files here contain only those.
 
-It is part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game. That repository lists all the parts.
+This is one part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game.
 
 ## What you need
 
-- GTA San Andreas **1.0 US**
-- [MoonLoader](https://www.blast.hk/moonloader/) 026
-- [Project Birds](https://www.patreon.com/c/MrRealistic)
+- GTA San Andreas **1.0 US** (`gta_sa.exe`). If you have the Steam or the Rockstar version, downgrade it to 1.0 US first.
+- [MoonLoader](https://www.blast.hk/moonloader/) 026.
+- [Project Birds](https://www.patreon.com/c/MrRealistic). The files here are made for version 2.0.
 
 ## Install
 
 1. Install MoonLoader and Project Birds.
-2. Put the two files from `lib` into `moonloader/lib` in the folder of the game. Do not do this when you have the original modules, because other scripts can need the rest of them.
-3. Start the game. To remove them, delete the two files.
+2. Download this repository. You do not have to build anything.
+3. If you already have MoonSDK or MoonAdditions in `moonloader/lib`, stop here. You do not need these files, and other scripts can need the originals.
+4. Close the game and copy `MoonSDK.lua` and `MoonAdditions.lua` from the folder `lib` into `moonloader/lib` in the folder of the game.
+5. Start the game. The birds of Project Birds should be there.
 
-I install my own setup with [App Recipes](https://github.com/Jorl17/app-recipes), my personal tool that puts a whole modded game together from a recipe. You do not need it for this.
+To remove them, delete the two files.
+
+I normally install my whole game with [App Recipes](https://github.com/Jorl17/app-recipes), my personal installer. You do not need it here.
 
 ## How it works
 
-Project Birds uses only a few functions of the two modules. The files here contain only those.
+- `MoonSDK.lua` contains `char.set_char_muted`, which stops a character from speaking. It calls the MoonLoader functions `disableCharSpeech` and `enableCharSpeech`.
+- `MoonAdditions.lua` contains `get_current_weather`. It reads the weather of the game from `0xC81320` (`CWeather::OldWeatherType`).
 
 ## Test
 
-`test.c` runs the modules and the start of Project Birds in the `lua51.dll` of MoonLoader, with stand-ins for the functions of the game.
+The test runs the two files in the `lua51.dll` of MoonLoader, with stand-ins for the functions of the game, and then loads the start of Project Birds with them. You need [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) to build it, and these files, which are not in this repository:
+
+- `lua51.dll` from your own MoonLoader,
+- `ProjectBirds.luac` from your own Project Birds, in a folder `birds` next to the test.
+
+Build and run it in the folder of this repository:
+
+    i686-w64-mingw32-clang -O1 -static -o test.exe test.c
+    test.exe <full path of lua51.dll> test.lua
 
 ## Licence
 
-GNU General Public License, version 3, see [LICENSE](LICENSE). GTA San Andreas belongs to Rockstar Games, and the other mods to their authors.
+GNU General Public License, version 3, see [LICENSE](LICENSE). GTA San Andreas belongs to Rockstar Games, and the other mods belong to their authors. This project has no connection to them.
