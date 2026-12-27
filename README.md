@@ -1,14 +1,14 @@
 # Birds Support
 
-Two small Lua modules with which Project Birds runs without MoonSDK and MoonAdditions.
+Two small Lua modules with which [Project Birds](https://www.patreon.com/c/MrRealistic) runs without MoonSDK and MoonAdditions.
 
 It is part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game. That repository lists all the parts.
 
 ## What you need
 
 - GTA San Andreas **1.0 US**
-- MoonLoader 026
-- Project Birds
+- [MoonLoader](https://www.blast.hk/moonloader/) 026
+- [Project Birds](https://www.patreon.com/c/MrRealistic)
 
 ## Install
 
